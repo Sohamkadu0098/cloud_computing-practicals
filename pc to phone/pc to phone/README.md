@@ -1,16 +1,25 @@
-# React + Vite
+# Practical 1 — PC-to-Phone Data Sync (React + Express)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+**Roll No:** C065  
+**Practical Report:** [C065 - cloud prac1.docx](./C065%20-%20cloud%20prac1.docx)
 
-Currently, two official plugins are available:
+## Overview
+A full-stack web application that lets a PC and a mobile phone on the same Wi-Fi network read and write shared form entries stored in a local JSON file (`data.json`).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
+- **Frontend:** React (`src/App.jsx`) built into `dist/`
+- **Backend:** Node.js + Express (`link.js`)
+- **Storage:** Local JSON file (`data.json`) via Node's `fs` module
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Folder Structure
+```text
+pc to phone/
+├── C065 - cloud prac1.docx
+├── README.md
+├── link.js
+├── data.json
+├── package.json
+├── vite.config.js
+└── src/
+    ├── App.jsx
+    └── App.css
